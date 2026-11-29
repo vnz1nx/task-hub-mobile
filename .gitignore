@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+.agents/
+contexto.md
+.env
+.env.*
+*.db
+*.sqlite
+*.keystore
+*.jks
