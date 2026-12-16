@@ -1,5 +1,7 @@
 # TaskHub Mobile
 
+![Preview de task-hub-mobile](./docs/preview.png)
+
 Aplicativo Android **offline-first** de tarefas, projetos, calendário e **Modo Caverna** para blocos de foco, complementar ao [TaskHub Desktop](https://github.com/vnz1nx/task-hub-desktop).
 
 ## O que é
@@ -53,6 +55,12 @@ npm run apk:debug
 ### Stack principal
 - **Mobile & UI:** React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
 - **Camada Nativa Android:** Capacitor 7 (`@capacitor/android`, `local-notifications`, `haptics`, `status-bar`, `app`)
+
+## Decisões Técnicas & Aprendizados
+
+- **Mesma base React + TypeScript empacotada com Capacitor 7:** reaproveitar os modelos de domínio do `task-hub-desktop` garantiu paridade de schema entre desktop e Android sem duplicar lógica em Java/Kotlin nativo.
+- **Snapshot único offline-first (`src/services/storage.ts`):** ler e gravar um snapshot estruturado facilita backup/restauração em JSON e sincronização bidirecional via ADB com o desktop.
+- **Notificações nativas locais + Haptics:** usar `@capacitor/local-notifications` entrega alarmes confiáveis do Modo Caverna mesmo em modo avião.
 
 ---
 
