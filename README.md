@@ -2,6 +2,11 @@
 
 ![Preview de task-hub-mobile](./docs/preview.png)
 
+| Modo Caverna — Cronômetro de Foco | Projetos e Organização Offline |
+| :---: | :---: |
+| ![Modo Caverna — Cronômetro de Foco](./docs/preview-2.png) | ![Projetos e Organização Offline](./docs/preview-3.png) |
+
+
 Aplicativo Android **offline-first** de tarefas, projetos, calendário e **Modo Caverna** para blocos de foco, complementar ao [TaskHub Desktop](https://github.com/vnz1nx/task-hub-desktop).
 
 ## O que é
